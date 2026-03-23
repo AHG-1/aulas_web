@@ -1,0 +1,15 @@
+.arthur{
+    background-color: red;
+    color: violet;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: oblique;
+    text-align: center;
+}
+table{
+    border: 2px solid;
+    padding: 3px;
+}
+#eu{
+    border-radius: 30%;
+    border: 2px dashed green;
+}

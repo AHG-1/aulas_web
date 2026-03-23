@@ -1,0 +1,58 @@
+#titulo{
+    text-align: center;
+}
+#paragrafo{
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+table,th,td{
+    table-layout: auto;
+    border: 1px solid;
+    text-align: center;
+    background-color: antiquewhite;
+
+}
+#aula{
+    background-color: green;
+
+}
+#lazer{
+    background-color: rgb(132, 132, 240);
+}
+.arthur{
+    display: flex;
+    justify-content: center;
+}
+#imagem{
+    margin-left: 35%;
+    margin-top: 5px;
+    width: 30%;;    
+}
+#descansar{
+    background-color: rgba(0, 0, 255, 0.623);
+}
+#cafe_manha{
+    background-color: rgb(238, 140, 48);
+}
+#igreja{
+    background-color: aliceblue;
+}
+#ingles{
+    background-color: rgb(255, 94, 94);
+}
+#almoço{
+    background-color: orange;
+}
+#trabalho{
+    background-color: blueviolet;
+}
+#por_do_sol{
+    background-color: rgb(255, 94, 0);
+}
+#dbv{
+    background-color: red;
+}
+#atividade_fisica{
+    background-color: bisque;
+}

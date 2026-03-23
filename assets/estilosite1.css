@@ -1,0 +1,23 @@
+.Titulo{
+    text-align: center;
+    background-color: red;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.Paragrafo{
+    margin-left: 10%;
+    margin-right: 55%;
+    text-align: justify;
+    background-color: bisque;
+}
+#cor{
+    background-color: blanchedalmond;
+}
+.Direita{
+    text-align: right;
+    margin-left: 55%;
+    margin-right: 10%;
+}
+#centro{
+    text-align: center;
+}
