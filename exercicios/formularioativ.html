@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <h4>DADOS DO CANDIDATO</h4>
+        <label for="Nome">Digite Seu nome</label>
+        <input type="text" name="Dados_Candidato" id="nome">
+        <br>
+        <label for="CPF">Digite Seu cpf</label>
+        <input type="text" name="Dados_Candidato" id="cpf">
+        <br>
+        <label for="Indentidade">Digite Seu Indentidade</label>
+        <input type="text" name="Dados_Candidato" id="Indentidade">
+        <br>
+        <label for="Endereço">Digite Seu Endereço</label>
+        <input type="text" name="Dados_Candidato" id="Endereço">
+        <br>
+        <label for="Data_nascimento">Digite Sua data de nascimento</label>
+        <input type="date" name="Dados_Candidato" id="Data_nascimento">
+        <br>
+
+        <h4>EXPERIENCIAS PROFISSIONAIS</h4>
+        <textarea name="texto_profissional" id="texto_profissional" rows="4" cols="50"></textarea>
+        <br>
+        <h4>FORMAÇÃO ACADEMICA</h4>
+        <textarea name="texto_academico" id="texto_academico" rows="4" cols="50"></textarea>
+        <br>
+        <h4>Conhecimentos com programação</h4>
+        <input type="range">
+        <br>
+        <h4>possiveis cargos</h4>
+        <select name="cargo" id="cargo">
+            <option value="programador">programador</option>
+            <option value="desenvolvedor">desenvolvedor</option>
+            <option value="suporte_tecnico">suporte_tecnico</option>
+            <option value="tecnico">tecnico</option>
+        </select>
+        <br>
+        <h4>Conhecimentos</h4>
+        <input type="checkbox" name="conhecimentos" id="delphi" value="delphi">delphi
+        <br>
+        <input type="checkbox" name="conhecimentos" id="C" value="C">C
+        <br>
+        <input type="checkbox" name="conhecimentos" id="python" value="python">python
+        <br>
+        <input type="checkbox" name="conhecimentos" id="html" value="html">html
+        <br>
+        <input type="checkbox" name="conhecimentos" id="css" value="css">css
+        <br>
+        <input type="checkbox" name="conhecimentos" id="java" value="java">java
+        <br>
+
+
+       <label for="arquivo">Selecione um arquivo:</label>
+       <br>
+       <input type="file" id="arquivo" name="arquivo">    
+       <br>
+       <input type="submit" value="Enviar">
+
+    </form>
+</body>
+</html>

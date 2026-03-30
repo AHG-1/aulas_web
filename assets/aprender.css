@@ -1,0 +1,19 @@
+.parte1{
+    text-align: center;
+    background-color: aqua;
+    border: 10px solid red;
+}
+.parte2{
+    background-color: bisque;
+}
+.parte1 img{
+    border: 10px solid green;
+    border-radius: 50%;
+    width: 600px;
+    height: 600px;
+}
+.parte3{
+    background-color: yellow;
+    padding-left: 200px;
+    margin: 0px 0px 0px 200px;
+}
